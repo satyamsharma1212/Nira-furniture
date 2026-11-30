@@ -177,7 +177,7 @@ export default function EnquiryPopup() {
                     formData.get("requirement") || ""
                   ).trim();
 
-                  const whatsappNumber = "918279416862";
+                  const whatsappNumber = "919326670824";
 
                   const whatsappMessage = `Hello NIRA Furniture,
 
