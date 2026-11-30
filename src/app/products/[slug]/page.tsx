@@ -4,6 +4,7 @@ import {
   ArrowLeft,
   ArrowRight,
   Check,
+  MessageCircle,
   Ruler,
   ShieldCheck,
   ShoppingBag,
@@ -811,20 +812,19 @@ export default async function ProductPage({
 
                   {/* REQUEST A QUOTE */}
 
-                  <Link
-                    href={`/quote?product=${product.id}`}
-                    className="group inline-flex min-h-14 flex-1 items-center justify-center gap-3 border border-[#B8860B] bg-[#B8860B] px-7 text-[12px] font-bold uppercase tracking-[0.18em] text-white transition-all duration-300 hover:border-[#241F18] hover:bg-[#241F18]"
-                  >
+               <Link
+  href={`/quote?product=${product.id}`}
+  className="group inline-flex min-h-14 flex-1 items-center justify-center gap-3 border border-[#B8860B] bg-[#B8860B] px-7 text-[12px] font-bold uppercase tracking-[0.18em] text-white transition-all duration-300 hover:border-[#241F18] hover:bg-[#241F18]"
+>
+  <MessageCircle size={19} />
 
-                    Request a Quote
+  Request a Quote
 
-                    <ArrowRight
-                      size={17}
-                      className="transition-transform duration-300 group-hover:translate-x-1"
-                    />
-
-                  </Link>
-
+  <ArrowRight
+    size={17}
+    className="transition-transform duration-300 group-hover:translate-x-1"
+  />
+</Link>
                   {/* CONTACT NIRA */}
 
                   <Link
